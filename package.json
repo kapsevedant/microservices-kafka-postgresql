@@ -1,0 +1,17 @@
+{
+  "name": "nodejs-microservices",
+  "version": "1.0.0",
+  "private": true,
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "commonjs",
+  "devDependencies": {
+    "tsc": "^2.0.4",
+    "typescript": "^7.0.2"
+  }
+}
